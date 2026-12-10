@@ -1,0 +1,28 @@
+remote_theme: simplonco/simplonline-ressources-jekyll-theme
+
+title: "Atelier : Git / GitHub"
+description: "Dans cet atelier, vous apprendrez comment collaborer à l'aide de Git et GitHub, comment gérer les conflits de fichiers et comment versionner votre code."
+github_org: simplonco
+lang: fr
+
+show_toc: false
+
+readme_index:
+  with_frontmatter: true
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+  auto_ids: true
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+plugins:
+  - jekyll-readme-index
+  - jekyll-remote-theme
+  - jekyll-stepper
